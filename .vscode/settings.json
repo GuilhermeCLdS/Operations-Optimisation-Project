@@ -1,4 +1,8 @@
 {
     "python-envs.defaultEnvManager": "ms-python.python:conda",
-    "python-envs.defaultPackageManager": "ms-python.python:conda"
+    "python-envs.defaultPackageManager": "ms-python.python:conda",
+    "terminal.integrated.env.linux": {
+        "PYTHONPATH": "${workspaceFolder}/version_1"
+    },
+    "python.analysis.extraPaths": ["${workspaceFolder}/version_1"]
 }

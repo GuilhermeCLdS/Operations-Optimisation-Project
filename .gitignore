@@ -1,2 +1,4 @@
-EU_DEM dataset/eudem_dem_3035_europe.tif
-EU_DEM dataset/eudem_dem_3035_europe.tif.ovr
+data/eu_dem_dataset/eudem_dem_3035_europe.tif
+data/eu_dem_dataset/eudem_dem_3035_europe.tif.ovr
+data/3-consumos-faturados-por-municipio-ultimos-10-anos.csv
+data/Continente_CAOP2025.gpkg

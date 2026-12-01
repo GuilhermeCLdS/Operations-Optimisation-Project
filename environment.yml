@@ -1,0 +1,16 @@
+name: AE4441-16-Project
+channels:
+  - gurobi
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - matplotlib
+  - pandas
+  - openpyxl
+  - geopandas
+  - shapely
+  - pyproj
+  - rasterio
+  - gurobi
+  - pip
