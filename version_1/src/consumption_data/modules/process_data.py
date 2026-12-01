@@ -20,4 +20,3 @@ def consumption_per_time(year:int, month: int = None):
 
 energy = consumption_per_time(year = YEAR,
                               month = MONTH)
-
