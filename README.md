@@ -40,7 +40,7 @@ Operations-Optimisation-Project/
 
 | Subfolder | Modules |
 |---|---|
-| `src/consumption_data/` | `read_energy_data.py`, `process_data.py`, `print_report.py`, `CAOP_reader.py` |
+| `src/consumption_data/` | `read_energy_data.py`, `process_data.py`, `print_report.py`, `CAOP_reader.py`, `CAOP_report.py` |
 | `src/map_visualisation/` | `plot_country.py`, `create_grid.py`, `get_elevations.py`, `plot_elevations.py`, `create_terrain_map.py` |
 
 All constants and file paths live in `src/global_parameters/global_parameters.py` and are imported from there.

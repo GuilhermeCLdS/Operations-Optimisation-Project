@@ -10,7 +10,7 @@ FIGURES_DIR = PROJECT_DIR / "version_1" / "figures"
 
 YEAR = 2024
 MONTH = 7
-PRINT_REPORT = False
+PRINT_REPORT = True
 COUNTRY_NAME = "Portugal"
 RES = 0.01
 RECALC_ELEV = False

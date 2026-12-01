@@ -4,5 +4,11 @@
     "terminal.integrated.env.linux": {
         "PYTHONPATH": "${workspaceFolder}/version_1"
     },
+    "terminal.integrated.env.windows": {
+        "PYTHONPATH": "${workspaceFolder}/version_1"
+    },
+    "terminal.integrated.env.osx": {
+        "PYTHONPATH": "${workspaceFolder}/version_1"
+    },
     "python.analysis.extraPaths": ["${workspaceFolder}/version_1"]
 }
